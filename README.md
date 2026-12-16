@@ -48,7 +48,7 @@ Projetar, executar e documentar casos de teste positivos e negativos para as fun
 ## Conteúdo do Repositório
 
 - `Urban_Scooter_Casos_de_Teste.xlsx`: planilha com os casos de teste, dados de teste e resultados (abas Web e API)
-- `bug-reports/`: capturas de tela de relatórios de bug do Jira
+- `bug-reports/`: relatórios de bug de exemplo (reproduzidos a partir da planilha; os originais foram registrados no Jira)
 
 ## O que aprendi
 
