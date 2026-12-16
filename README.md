@@ -4,7 +4,7 @@ Projeto final do bootcamp de QA da TripleTen. O objetivo foi testar o **Urban Sc
 
 ## Objetivo
 
-Projetar, executar e documentar casos de teste positivos e negativos para as funcionalidades de maior prioridade do produto, registrando os defeitos encontrados.
+Projetar, executar e documentar casos de teste positivos e negativos para as funcionalidades de maior prioridade do produto, registrando os bugs encontrados.
 
 ## Escopo
 
@@ -41,7 +41,7 @@ Projetar, executar e documentar casos de teste positivos e negativos para as fun
 
 - **Técnicas de design de teste:** classes de equivalência, análise de valores-limite, testes positivos e negativos
 - **Testes de API:** Postman
-- **Gestão de defeitos:** Jira (relatórios com título, passos, resultado esperado, resultado real e prioridade)
+- **Gestão de bugs:** Jira (relatórios com título, passos, resultado esperado, resultado real e prioridade)
 - **Documentação:** Google Sheets
 - **Testes web:** Google Chrome e Opera
 
@@ -54,7 +54,7 @@ Projetar, executar e documentar casos de teste positivos e negativos para as fun
 
 - Derivar casos de teste a partir de requisitos usando classes de equivalência e valores-limite
 - Validar códigos de resposta HTTP (201, 400, 404, 409, 500) e identificar quando a API não segue o contrato esperado
-- Documentar defeitos de forma reproduzível e priorizá-los
+- Documentar bugs de forma reproduzível e priorizá-los
 - Distribuir o tempo de teste entre tarefas com prioridades diferentes
 
 ## Melhorias Possíveis
