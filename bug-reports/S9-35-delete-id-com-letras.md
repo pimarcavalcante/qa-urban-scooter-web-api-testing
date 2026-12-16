@@ -1,8 +1,9 @@
 # S9-35: DELETE de entregador com ID contendo letras retorna 500
 
-**Tipo:** API | **Prioridade:** Grande
-**Caso de teste:** TA-32
-**Endpoint:** `DELETE api/v1/courier/{id}`
+- **Tipo:** API
+- **Prioridade:** Grande
+- **Caso de teste:** TA-32
+- **Endpoint:** `DELETE api/v1/courier/{id}`
 
 ## Passos para reproduzir
 
