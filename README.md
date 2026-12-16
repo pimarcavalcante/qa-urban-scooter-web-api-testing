@@ -62,3 +62,4 @@ Projetar, executar e documentar casos de teste positivos e negativos para as fun
 - Automatizar a regressão dos casos de API
 - Ampliar a cobertura com testes de layout e testes mobile
 - Incluir testes de segurança e de desempenho nos endpoints
+
