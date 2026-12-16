@@ -23,3 +23,5 @@ O mesmo comportamento ocorre com IDs com caracteres especiais (`@#%`, S9-36) e c
 
 ---
 *Relatório reproduzido a partir da planilha de testes. O original foi registrado no Jira durante o projeto.*
+
+
