@@ -1,8 +1,9 @@
 # S9-3: Campo "Sobrenome" aceita 16 caracteres
 
-**Tipo:** Web | **Prioridade:** Pequeno
-**Caso de teste:** TW-23
-**Ambiente:** Google Chrome e Opera, resolução 1280x720
+- **Tipo:** Web
+- **Prioridade:** Pequeno
+- **Caso de teste:** TW-23
+- **Ambiente:** Google Chrome e Opera, resolução 1280x720
 
 ## Passos para reproduzir
 
